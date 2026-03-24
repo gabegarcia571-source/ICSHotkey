@@ -13,6 +13,8 @@ NOTE: On Windows, 'keyboard' requires the script to run as Administrator
 """
 
 import logging
+import os
+import socket
 import sys
 import time
 
@@ -29,6 +31,27 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 HOTKEY = "ctrl+shift+e"
+SINGLE_INSTANCE_PORT = 47631
+_instance_socket: socket.socket | None = None
+
+
+def _acquire_single_instance_lock() -> bool:
+    """
+    Acquire a localhost TCP port lock.
+    If binding fails, another listener instance is already running.
+    """
+    global _instance_socket
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    try:
+        sock.bind(("127.0.0.1", SINGLE_INSTANCE_PORT))
+        sock.listen(1)
+    except OSError:
+        sock.close()
+        return False
+
+    _instance_socket = sock
+    return True
 
 
 def main() -> None:
@@ -42,8 +65,19 @@ def main() -> None:
         sys.exit(1)
 
     from highlight_entrypoint import trigger
+    import ics_pipeline
+
+    if not _acquire_single_instance_lock():
+        logger.error(
+            "Another ICS hotkey listener appears to already be running. "
+            "Close duplicate listener windows and try again."
+        )
+        sys.exit(1)
 
     logger.info("ICS Hotkey Listener started.")
+    logger.info("Listener PID: %s", os.getpid())
+    logger.info("Loaded pipeline module: %s", getattr(ics_pipeline, "__file__", "UNKNOWN"))
+    logger.info("Loaded pipeline version: %s", getattr(ics_pipeline, "PIPELINE_VERSION", "NO_VERSION_ATTR"))
     logger.info("Press  %s  to extract clipboard text into an ICS file.", HOTKEY.upper())
     logger.info("Press  Ctrl+C  in this window (or close it) to stop.")
 
@@ -53,6 +87,9 @@ def main() -> None:
         keyboard.wait()            # Blocks forever; releases on Ctrl+C
     except KeyboardInterrupt:
         logger.info("Listener stopped by user.")
+    finally:
+        if _instance_socket is not None:
+            _instance_socket.close()
 
 
 if __name__ == "__main__":
