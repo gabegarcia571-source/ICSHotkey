@@ -1,0 +1,372 @@
+2026-03-18 21:40:42,254 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 21:40:42,254 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 21:40:42,255 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 21:41:47,545 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 21:41:47,757 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-18 21:41:47,758 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-18 21:42:15,121 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 21:42:15,287 [INFO] clipboard_reader: Clipboard read: 532 characters
+2026-03-18 21:42:26,315 [INFO] highlight_entrypoint: Running calendar pipeline…
+2026-03-18 21:42:26,317 [INFO] ics_pipeline: Pipeline started. Text length: 532 chars
+2026-03-18 21:43:28,369 [ERROR] highlight_entrypoint: Pipeline error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=60)
+2026-03-18 21:46:11,042 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 21:46:11,042 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 21:46:11,044 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 21:47:00,777 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 21:47:00,953 [INFO] clipboard_reader: Clipboard read: 596 characters
+2026-03-18 21:47:06,576 [INFO] highlight_entrypoint: Running calendar pipeline…
+2026-03-18 21:47:06,578 [INFO] ics_pipeline: Pipeline started. Text length: 596 chars
+2026-03-18 21:47:43,024 [INFO] ics_pipeline: Extracted 2 event(s): ['ESPN Bracket Challenge', 'ESPN Bracket Challenge']
+2026-03-18 21:47:43,028 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_214743.ics
+2026-03-18 21:47:43,028 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Opening C:\Users\12022\Downloads\events_20260318_214743.ics
+2026-03-18 21:47:43,562 [INFO] highlight_entrypoint: Opened ICS: C:\Users\12022\Downloads\events_20260318_214743.ics
+2026-03-18 21:58:03,121 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 21:58:03,122 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 21:58:03,122 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 21:58:14,771 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 21:58:14,927 [INFO] clipboard_reader: Clipboard read: 524 characters
+2026-03-18 21:58:18,201 [INFO] highlight_entrypoint: Running calendar pipeline…
+2026-03-18 21:58:18,203 [INFO] ics_pipeline: Pipeline started. Text length: 522 chars
+2026-03-18 21:59:14,419 [INFO] ics_pipeline: Extracted 2 event(s): ["Men's NCAA Basketball Tournament Bracket Challenge", "Women's NCAA Basketball Tournament Bracket Challenge"]
+2026-03-18 21:59:14,421 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_215914.ics
+2026-03-18 21:59:14,421 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Opening C:\Users\12022\Downloads\events_20260318_215914.ics
+2026-03-18 21:59:14,528 [INFO] highlight_entrypoint: Opened ICS via Outlook /vcal: C:\Users\12022\Downloads\events_20260318_215914.ics
+2026-03-18 22:08:13,781 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 22:08:13,941 [INFO] clipboard_reader: Clipboard read: 85 characters
+2026-03-18 22:08:18,532 [INFO] highlight_entrypoint: Running calendar pipeline…
+2026-03-18 22:08:18,535 [INFO] ics_pipeline: Pipeline started. Text length: 84 chars
+2026-03-18 22:08:22,611 [ERROR] highlight_entrypoint: Pipeline error: Cannot reach Ollama at localhost:11434. Make sure Ollama is running (start-ics.bat).
+2026-03-18 22:14:56,474 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 22:14:56,475 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 22:14:56,475 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 22:15:55,057 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard…
+2026-03-18 22:15:55,231 [INFO] clipboard_reader: Clipboard read: 77 characters
+2026-03-18 22:15:57,191 [INFO] highlight_entrypoint: Running calendar pipeline…
+2026-03-18 22:15:57,205 [INFO] ics_pipeline: Pipeline started. Text length: 76 chars
+2026-03-18 22:16:35,562 [INFO] ics_pipeline: Extracted 1 event(s): ['Homework Submission Grading Due']
+2026-03-18 22:16:35,563 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_221635.ics
+2026-03-18 22:16:35,564 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently…
+2026-03-18 22:16:36,230 [INFO] highlight_entrypoint: Added to Outlook: 'Homework Submission Grading Due' on 2026-03-24
+2026-03-18 22:16:36,236 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-18 22:21:12,342 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 22:21:12,342 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 22:21:12,343 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 22:21:53,466 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:21:53,625 [INFO] clipboard_reader: Clipboard read: 132 characters
+2026-03-18 22:21:56,476 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-18 22:21:56,478 [INFO] ics_pipeline: Pipeline started. Text length: 132 chars
+2026-03-18 22:22:33,761 [INFO] ics_pipeline: Extracted 1 event(s): ['Checking In']
+2026-03-18 22:22:33,763 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_222233.ics
+2026-03-18 22:22:33,763 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-18 22:22:36,042 [INFO] highlight_entrypoint: Added to Outlook: 'Checking In' on 2023-03-20
+2026-03-18 22:22:36,050 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-18 22:28:25,442 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 22:28:25,443 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 22:28:25,443 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 22:28:50,287 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:28:50,287 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:28:50,438 [INFO] clipboard_reader: Clipboard read: 170 characters
+2026-03-18 22:28:50,441 [INFO] clipboard_reader: Clipboard read: 170 characters
+2026-03-18 22:28:55,233 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-18 22:28:55,235 [INFO] ics_pipeline: Pipeline started. Text length: 170 chars
+2026-03-18 22:28:58,120 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-18 22:29:38,192 [ERROR] highlight_entrypoint: Pipeline error: Illegal trailing comma before end of array: line 10 column 2 (char 213)
+2026-03-18 22:29:59,990 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-18 22:29:59,991 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-18 22:29:59,991 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-18 22:31:14,646 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:31:14,646 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:31:14,798 [INFO] clipboard_reader: Clipboard read: 75 characters
+
+2026-03-18 22:31:14,801 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-18 22:31:17,035 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-18 22:31:17,036 [INFO] ics_pipeline: Pipeline started. Text length: 75 chars
+2026-03-18 22:31:31,721 [INFO] ics_pipeline: Extracted 1 event(s): ['Basketball Game']
+2026-03-18 22:31:31,736 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_223131.ics
+2026-03-18 22:31:31,736 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-18 22:31:33,497 [INFO] highlight_entrypoint: Added to Outlook: 'Basketball Game' on 2026-12-31
+2026-03-18 22:31:33,501 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-18 22:32:55,725 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:32:55,725 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:32:55,877 [INFO] clipboard_reader: Clipboard read: 174 characters
+2026-03-18 22:33:03,157 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-18 22:33:04,306 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-18 22:33:04,307 [INFO] ics_pipeline: Pipeline started. Text length: 174 chars
+2026-03-18 22:33:26,323 [INFO] ics_pipeline: Extracted 1 event(s): ['POCKET 9s USA LATENIGHT']
+2026-03-18 22:33:26,325 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_223326.ics
+2026-03-18 22:33:26,325 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-18 22:33:27,592 [INFO] highlight_entrypoint: Added to Outlook: 'POCKET 9s USA LATENIGHT' on 2026-03-04
+2026-03-18 22:33:27,596 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-18 22:33:45,342 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:33:45,342 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-18 22:33:45,493 [INFO] clipboard_reader: Clipboard read: 56 characters
+2026-03-18 22:33:45,494 [INFO] clipboard_reader: Clipboard read: 56 characters
+2026-03-18 22:33:49,699 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-18 22:33:50,890 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-18 22:33:50,891 [INFO] ics_pipeline: Pipeline started. Text length: 55 chars
+2026-03-18 22:34:06,266 [INFO] ics_pipeline: Extracted 1 event(s): ['UVA Wide 8 Ball Tournament']
+2026-03-18 22:34:06,267 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260318_223406.ics
+2026-03-18 22:34:06,268 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-18 22:34:07,391 [INFO] highlight_entrypoint: Added to Outlook: 'UVA Wide 8 Ball Tournament' on 2026-03-28
+2026-03-18 22:34:07,394 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-19 12:13:16,629 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-19 12:13:16,631 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-19 12:13:16,631 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-19 12:14:40,825 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 12:14:41,069 [INFO] clipboard_reader: Clipboard read: 288 characters
+2026-03-19 12:14:54,569 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-19 12:14:54,574 [INFO] ics_pipeline: Pipeline started. Text length: 288 chars
+2026-03-19 12:15:51,643 [INFO] ics_pipeline: Extracted 2 event(s): ['Lab', 'Assignment #4']
+2026-03-19 12:15:51,646 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260319_121551.ics
+2026-03-19 12:15:51,646 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Adding to Outlook silently...
+2026-03-19 12:15:55,372 [INFO] highlight_entrypoint: Added to Outlook: 'Lab' on 2023-03-23
+2026-03-19 12:15:55,472 [INFO] highlight_entrypoint: Added to Outlook: 'Assignment #4' on 2023-03-25
+2026-03-19 12:15:55,479 [INFO] highlight_entrypoint: Done. 2 event(s) added to calendar.
+2026-03-19 12:18:24,099 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-19 12:18:24,100 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-19 12:18:24,101 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-19 12:19:07,074 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 12:19:07,075 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 12:19:07,332 [INFO] clipboard_reader: Clipboard read: 285 characters
+2026-03-19 12:19:07,335 [INFO] clipboard_reader: Clipboard read: 285 characters
+2026-03-19 12:19:12,167 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-19 12:19:12,169 [INFO] ics_pipeline: Pipeline started. Text length: 283 chars
+2026-03-19 12:19:15,054 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-19 12:19:49,162 [INFO] ics_pipeline: Extracted 2 event(s): ['Lab Due', 'Assignment Due']
+2026-03-19 12:19:49,164 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260319_121949.ics
+2026-03-19 12:19:49,164 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Adding to Outlook silently...
+2026-03-19 12:19:49,272 [INFO] highlight_entrypoint: Added to Outlook: 'Lab Due' on 2026-03-23
+2026-03-19 12:19:49,329 [INFO] highlight_entrypoint: Added to Outlook: 'Assignment Due' on 2026-03-25
+2026-03-19 12:19:49,333 [INFO] highlight_entrypoint: Done. 2 event(s) added to calendar.
+2026-03-19 20:42:21,120 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 20:42:21,121 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 20:42:21,123 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-19 20:42:21,278 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-19 20:42:21,280 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-19 20:42:21,285 [INFO] clipboard_reader: Clipboard read: 147 characters
+2026-03-19 20:42:21,295 [INFO] clipboard_reader: Clipboard read: 147 characters
+2026-03-19 20:42:27,980 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-19 20:42:28,936 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-19 20:42:29,759 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-19 20:42:29,767 [INFO] ics_pipeline: Pipeline started. Text length: 146 chars
+2026-03-19 20:43:31,032 [INFO] ics_pipeline: Extracted 1 event(s): ['Connect with Gabriel']
+2026-03-19 20:43:31,035 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260319_204331.ics
+2026-03-19 20:43:31,035 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-19 20:43:34,269 [INFO] highlight_entrypoint: Added to Outlook: 'Connect with Gabriel' on 2026-03-25
+2026-03-19 20:43:34,280 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-20 17:14:51,787 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-20 17:14:51,788 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-20 17:14:51,945 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-20 17:14:51,945 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-20 17:14:51,945 [INFO] clipboard_reader: Clipboard read: 49 characters
+2026-03-20 17:14:51,946 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-20 17:14:51,946 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-20 17:14:53,914 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-20 17:14:53,915 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-20 17:14:53,916 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-20 17:14:56,722 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-20 17:14:56,728 [INFO] ics_pipeline: Pipeline started. Text length: 49 chars
+2026-03-20 17:15:04,161 [ERROR] highlight_entrypoint: Pipeline error: Ollama returned HTTP 500
+2026-03-20 17:16:07,153 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-20 17:16:07,154 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-20 17:16:07,306 [INFO] clipboard_reader: Clipboard read: 72 characters
+2026-03-20 17:16:07,307 [INFO] clipboard_reader: Clipboard read: 72 characters
+2026-03-20 17:16:07,308 [INFO] clipboard_reader: Clipboard read: 72 characters
+2026-03-20 17:16:07,383 [INFO] clipboard_reader: Clipboard read: 72 characters
+2026-03-20 17:16:12,314 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-20 17:16:13,358 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-20 17:16:14,155 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-20 17:16:15,604 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-20 17:16:15,606 [INFO] ics_pipeline: Pipeline started. Text length: 72 chars
+2026-03-20 17:17:09,773 [INFO] ics_pipeline: Extracted 1 event(s): ['Checking In']
+2026-03-20 17:17:09,777 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260320_171709.ics
+2026-03-20 17:17:09,778 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-20 17:17:13,740 [INFO] highlight_entrypoint: Added to Outlook: 'Checking In' on 2023-03-27
+2026-03-20 17:17:13,750 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-21 16:14:20,538 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-21 16:14:20,540 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-21 16:14:20,541 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-21 16:15:28,405 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-21 16:15:28,410 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-21 16:15:28,409 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-21 16:15:28,412 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-21 16:15:28,567 [INFO] clipboard_reader: Clipboard read: 157 characters
+2026-03-21 16:15:28,574 [INFO] clipboard_reader: Clipboard read: 157 characters
+2026-03-21 16:15:28,577 [INFO] clipboard_reader: Clipboard read: 157 characters
+2026-03-21 16:15:28,638 [INFO] clipboard_reader: Clipboard read: 157 characters
+2026-03-21 16:15:36,301 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-21 16:15:36,307 [INFO] ics_pipeline: Pipeline started. Text length: 157 chars
+2026-03-21 16:15:46,067 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-21 16:15:46,915 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-21 16:15:47,636 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-21 16:16:41,995 [INFO] ics_pipeline: Extracted 1 event(s): ['Creating data visualizations']
+2026-03-21 16:16:41,999 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260321_161641.ics
+2026-03-21 16:16:41,999 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-21 16:16:46,345 [INFO] highlight_entrypoint: Added to Outlook: 'Creating data visualizations' on 2026-03-25
+2026-03-21 16:16:46,356 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-22 16:22:01,328 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:01,328 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:01,328 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:01,496 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-22 16:22:01,496 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-22 16:22:01,496 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-22 16:22:01,497 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-22 16:22:01,496 [INFO] clipboard_reader: Clipboard read: 240 characters
+2026-03-22 16:22:01,497 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-22 16:22:01,499 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-22 16:22:04,905 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-22 16:22:04,907 [INFO] ics_pipeline: Pipeline started. Text length: 240 chars
+2026-03-22 16:22:19,471 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:19,472 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:19,472 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:19,472 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-22 16:22:19,623 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-22 16:22:19,623 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-22 16:22:19,624 [INFO] clipboard_reader: Clipboard read: 240 characters
+2026-03-22 16:22:19,624 [INFO] clipboard_reader: Clipboard read: 240 characters
+2026-03-22 16:22:21,638 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-22 16:22:22,370 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-22 16:22:49,578 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-22 16:22:49,580 [INFO] ics_pipeline: Pipeline started. Text length: 240 chars
+2026-03-22 16:23:00,118 [INFO] ics_pipeline: Extracted 2 event(s): ['Mid-term Examinations Pickup', 'Mid-term Examinations Pickup']
+2026-03-22 16:23:00,123 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260322_162300.ics
+2026-03-22 16:23:00,123 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Adding to Outlook silently...
+2026-03-22 16:23:02,811 [INFO] highlight_entrypoint: Added to Outlook: 'Mid-term Examinations Pickup' on 2026-03-25
+2026-03-22 16:23:02,914 [INFO] highlight_entrypoint: Added to Outlook: 'Mid-term Examinations Pickup' on 2026-03-26
+2026-03-22 16:23:02,916 [INFO] highlight_entrypoint: Done. 2 event(s) added to calendar.
+2026-03-22 16:23:22,408 [INFO] ics_pipeline: Extracted 2 event(s): ['Mid-term examination pickup', 'Mid-term examination pickup']
+2026-03-22 16:23:22,410 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260322_162322.ics
+2026-03-22 16:23:22,410 [INFO] highlight_entrypoint: Pipeline complete. 2 event(s). Adding to Outlook silently...
+2026-03-22 16:23:23,782 [INFO] highlight_entrypoint: Added to Outlook: 'Mid-term examination pickup' on 2026-03-25
+2026-03-22 16:23:23,847 [INFO] highlight_entrypoint: Added to Outlook: 'Mid-term examination pickup' on 2026-03-26
+2026-03-22 16:23:23,850 [INFO] highlight_entrypoint: Done. 2 event(s) added to calendar.
+2026-03-23 15:37:58,989 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-23 15:37:59,003 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-23 15:37:59,004 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-23 15:38:20,539 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-23 15:38:20,763 [INFO] clipboard_reader: Clipboard read: 218 characters
+2026-03-23 15:38:22,897 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-23 15:38:23,050 [INFO] clipboard_reader: Clipboard read: 218 characters
+2026-03-23 15:38:31,576 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-23 15:38:31,578 [INFO] ics_pipeline: Pipeline started. Text length: 218 chars
+2026-03-23 15:38:32,989 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-23 15:39:37,046 [INFO] ics_pipeline: Extracted 1 event(s): ['Hang out with faculty and fellow students']
+2026-03-23 15:39:37,048 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260323_153937.ics
+2026-03-23 15:39:37,049 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-23 15:39:40,954 [INFO] highlight_entrypoint: Added to Outlook: 'Hang out with faculty and fellow students' on 2023-03-25
+2026-03-23 15:39:40,965 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:05:32,801 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:05:32,961 [INFO] clipboard_reader: Clipboard read: 50 characters
+2026-03-24 11:05:38,250 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:05:38,254 [INFO] ics_pipeline: Pipeline started. Text length: 50 chars
+2026-03-24 11:05:39,671 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-24 11:05:39,672 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-24 11:05:39,674 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-24 11:06:30,222 [INFO] ics_pipeline: Extracted 1 event(s): ['Event']
+2026-03-24 11:06:30,227 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_110630.ics
+2026-03-24 11:06:30,228 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:06:34,858 [INFO] highlight_entrypoint: Added to Outlook: 'Event' on 2026-04-15
+2026-03-24 11:06:34,868 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:20:59,077 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:20:59,078 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:20:59,229 [INFO] clipboard_reader: Clipboard read: 116 characters
+2026-03-24 11:20:59,308 [INFO] clipboard_reader: Clipboard read: 116 characters
+2026-03-24 11:21:03,253 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-24 11:21:05,292 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:21:05,294 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:21:59,155 [INFO] ics_pipeline: Extracted 1 event(s): ['Bonfire Bible Study']
+2026-03-24 11:21:59,158 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_112159.ics
+2026-03-24 11:21:59,158 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:22:02,272 [INFO] highlight_entrypoint: Added to Outlook: 'Bonfire Bible Study' on 2026-10-28
+2026-03-24 11:22:02,282 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:22:49,257 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:22:49,258 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:22:49,409 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:22:49,410 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:22:52,585 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:22:52,595 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:23:10,578 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 11:23:10,581 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_112310.ics
+2026-03-24 11:23:10,581 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:23:13,709 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-10-21
+2026-03-24 11:23:13,714 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:23:21,949 [INFO] highlight_entrypoint: User cancelled at confirmation dialog.
+2026-03-24 11:35:09,260 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:35:09,261 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:35:09,412 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:35:09,413 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:35:12,962 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:35:12,967 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:35:42,321 [INFO] __main__: ICS Hotkey Listener started.
+2026-03-24 11:35:42,322 [INFO] __main__: Press  CTRL+SHIFT+E  to extract clipboard text into an ICS file.
+2026-03-24 11:35:42,323 [INFO] __main__: Press  Ctrl+C  in this window (or close it) to stop.
+2026-03-24 11:35:50,601 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:35:50,607 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:36:09,383 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 11:36:09,385 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_113609.ics
+2026-03-24 11:36:09,386 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:36:13,090 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-03-31
+2026-03-24 11:36:13,100 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:36:25,937 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 11:36:25,939 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_113625.ics
+2026-03-24 11:36:25,939 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:36:27,855 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-09-29
+2026-03-24 11:36:27,859 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:45:51,611 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:45:51,611 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:45:51,763 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-24 11:45:51,763 [INFO] clipboard_reader: Clipboard read: 116 characters
+2026-03-24 11:45:51,764 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-24 11:45:55,197 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:45:55,198 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:46:32,522 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:46:32,521 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:46:32,674 [INFO] clipboard_reader: Clipboard is empty or non-text.
+2026-03-24 11:46:32,674 [WARNING] highlight_entrypoint: Clipboard empty or non-text — aborting.
+2026-03-24 11:46:35,428 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:46:35,465 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:46:54,683 [INFO] ics_pipeline: Extracted 1 event(s): ['BONFIRE BIBLE STUDY']
+2026-03-24 11:46:54,686 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_114654.ics
+2026-03-24 11:46:54,686 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:46:59,028 [INFO] highlight_entrypoint: Added to Outlook: 'BONFIRE BIBLE STUDY' on 2026-03-24
+2026-03-24 11:46:59,041 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:47:16,039 [INFO] ics_pipeline: Extracted 1 event(s): ['BONFIRE BIBLE STUDY']
+2026-03-24 11:47:16,041 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_114716.ics
+2026-03-24 11:47:16,041 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:47:18,341 [INFO] highlight_entrypoint: Added to Outlook: 'BONFIRE BIBLE STUDY' on 2026-08-25
+2026-03-24 11:47:18,349 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:55:42,058 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:55:42,211 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:55:42,212 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:55:45,529 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:55:45,530 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:55:46,262 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:55:46,264 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:56:38,216 [INFO] ics_pipeline: Extracted 1 event(s): ['BONFIRE BIBLE STUDY']
+2026-03-24 11:56:38,217 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_115638.ics
+2026-03-24 11:56:38,221 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:56:41,110 [INFO] highlight_entrypoint: Added to Outlook: 'BONFIRE BIBLE STUDY' on 2026-11-17
+2026-03-24 11:56:41,125 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:56:57,238 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 11:56:57,245 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_115657.ics
+2026-03-24 11:56:57,246 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:56:59,608 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-11-17
+2026-03-24 11:56:59,644 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 11:59:36,993 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:59:36,994 [INFO] highlight_entrypoint: Hotkey triggered — reading clipboard...
+2026-03-24 11:59:37,145 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:59:37,146 [INFO] clipboard_reader: Clipboard read: 120 characters
+2026-03-24 11:59:39,695 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:59:39,697 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:59:40,287 [INFO] highlight_entrypoint: Running calendar pipeline...
+2026-03-24 11:59:40,289 [INFO] ics_pipeline: Pipeline started. Text length: 116 chars
+2026-03-24 11:59:57,134 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 11:59:57,136 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_115957.ics
+2026-03-24 11:59:57,137 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 11:59:59,528 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-09-07
+2026-03-24 11:59:59,548 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.
+2026-03-24 12:00:11,966 [INFO] ics_pipeline: Extracted 1 event(s): ['Bible Study']
+2026-03-24 12:00:11,968 [INFO] ics_pipeline: ICS saved to: C:\Users\12022\Downloads\events_20260324_120011.ics
+2026-03-24 12:00:11,968 [INFO] highlight_entrypoint: Pipeline complete. 1 event(s). Adding to Outlook silently...
+2026-03-24 12:00:14,278 [INFO] highlight_entrypoint: Added to Outlook: 'Bible Study' on 2026-09-29
+2026-03-24 12:00:14,285 [INFO] highlight_entrypoint: Done. 1 event(s) added to calendar.

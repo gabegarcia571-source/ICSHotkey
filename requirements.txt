@@ -1,0 +1,8 @@
+# ICS Hotkey Listener — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+keyboard>=0.13.5      # Global hotkey registration (Windows)
+pyperclip>=1.8.2      # Cross-platform clipboard access
+requests>=2.31.0      # HTTP calls to Ollama API
+pywin32>=306          # Outlook COM automation (silent calendar add)
+win10toast>=0.9       # Windows toast notifications

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Email → ICS</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; background: #f9fafb; color: #111; }
+  h1 { font-size: 22px; margin-bottom: 6px; }
+  p.sub { color: #555; font-size: 14px; margin-bottom: 20px; }
+  textarea { width: 100%; height: 180px; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; font-family: inherit; resize: vertical; background: #fff; }
+  .row { display: flex; gap: 10px; margin: 12px 0; align-items: center; }
+  button { padding: 9px 22px; border: none; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  #extractBtn { background: #2563eb; color: #fff; }
+  #extractBtn:disabled { background: #93c5fd; cursor: default; }
+  #downloadBtn { background: #16a34a; color: #fff; display: none; }
+  .status { font-size: 13px; color: #2563eb; }
+  .error { background: #fef2f2; border: 1px solid #fca5a5; border-radius: 8px; padding: 12px; font-size: 13px; color: #b91c1c; display: none; margin-top: 10px; }
+  .events { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+  .card { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 12px 14px; }
+  .card h3 { font-size: 15px; margin-bottom: 4px; }
+  .card .meta { font-size: 13px; color: #555; margin-bottom: 3px; }
+  .card select { margin-top: 8px; font-size: 13px; padding: 4px 8px; border-radius: 6px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+  .model-row { display: flex; gap: 8px; align-items: center; margin-bottom: 16px; font-size: 13px; color: #555; }
+  .model-row select { padding: 4px 8px; border-radius: 6px; border: 1px solid #ddd; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>📅 Email → ICS</h1>
+<p class="sub">Paste any email or text with dates. Extracts events locally via Ollama.</p>
+
+<div class="model-row">
+  Model:
+  <select id="modelSelect">
+    <option value="llama3:latest">llama3</option>
+    <option value="phi3:latest">phi3</option>
+  </select>
+</div>
+
+<textarea id="emailText" placeholder="Paste your email, invite, or any text with event details here..."></textarea>
+
+<div class="row">
+  <button id="extractBtn" onclick="extract()">Extract Events</button>
+  <button id="downloadBtn" onclick="download()">⬇️ Download .ics</button>
+  <span class="status" id="status"></span>
+</div>
+
+<div class="error" id="errorBox"></div>
+<div class="events" id="eventList"></div>
+
+<script>
+const CATEGORIES = ["Class","Extracurricular","Homework","Meetings","Personal","Yellow category"];
+const CAT_COLORS = {
+  "Class":"#3b82f6","Extracurricular":"#f97316","Homework":"#ec4899",
+  "Meetings":"#22c55e","Personal":"#a855f7","Yellow category":"#eab308"
+};
+
+let extractedEvents = [];
+let categoryOverrides = {};
+
+const SYSTEM = `You are a calendar event extractor. Extract ALL events from the user's text.
+Return ONLY a valid JSON array. No markdown, no explanation, no backticks.
+Each event object must have exactly these fields:
+- title (string)
+- date (YYYY-MM-DD string) — if year is ambiguous use 2026, unless that date has passed, then use 2027
+- startTime (HH:MM 24h string, or null if not specified)
+- endTime (HH:MM 24h string, or null if not specified)
+- location (string or null)
+- description (string — brief summary)
+- category (one of: Class, Extracurricular, Homework, Meetings, Personal, Yellow category — pick best fit, or null)
+For multi-day events, create one entry per day or use the first date.
+If no time is given, set startTime and endTime to null (all-day event).`;
+
+async function extract() {
+  const text = document.getElementById("emailText").value.trim();
+  if (!text) return;
+  const model = document.getElementById("modelSelect").value;
+  const btn = document.getElementById("extractBtn");
+  const status = document.getElementById("status");
+  const errBox = document.getElementById("errorBox");
+
+  btn.disabled = true;
+  status.textContent = "⏳ Extracting…";
+  errBox.style.display = "none";
+  document.getElementById("eventList").innerHTML = "";
+  document.getElementById("downloadBtn").style.display = "none";
+  extractedEvents = [];
+  categoryOverrides = {};
+
+  try {
+    const res = await fetch("http://localhost:11434/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model,
+        stream: false,
+        messages: [
+          { role: "system", content: SYSTEM },
+          { role: "user", content: `Extract all calendar events from this text:\n\n${text}` }
+        ]
+      })
+    });
+
+    if (!res.ok) throw new Error(`Ollama responded with status ${res.status}`);
+    const data = await res.json();
+    const raw = data.message?.content || "";
+
+    // Strip any accidental markdown fences
+    const cleaned = raw.replace(/```json|```/gi, "").trim();
+
+    // Find the JSON array
+    const match = cleaned.match(/\[[\s\S]*\]/);
+    if (!match) throw new Error("Model didn't return a JSON array. Try again or switch to llama3.");
+
+    const parsed = JSON.parse(match[0]);
+    if (!Array.isArray(parsed) || parsed.length === 0) throw new Error("No events found in that text.");
+
+    extractedEvents = parsed;
+    status.textContent = `✅ ${parsed.length} event${parsed.length > 1 ? "s" : ""} found`;
+    renderEvents(parsed);
+    document.getElementById("downloadBtn").style.display = "inline-block";
+
+  } catch (err) {
+    status.textContent = "";
+    errBox.textContent = "Error: " + err.message;
+    errBox.style.display = "block";
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function renderEvents(events) {
+  const list = document.getElementById("eventList");
+  list.innerHTML = "";
+  events.forEach((ev, i) => {
+    const cat = ev.category || "";
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <h3>${ev.title}</h3>
+      <div class="meta">📆 ${ev.date}${ev.startTime ? " · " + ev.startTime + (ev.endTime ? "–" + ev.endTime : "") : " (all day)"}</div>
+      ${ev.location ? `<div class="meta">📍 ${ev.location}</div>` : ""}
+      ${ev.description ? `<div class="meta" style="color:#666">${ev.description}</div>` : ""}
+      <select id="cat_${i}" onchange="categoryOverrides[${i}]=this.value" style="color:${CAT_COLORS[cat]||'#666'}">
+        <option value="">— no category —</option>
+        ${CATEGORIES.map(c => `<option value="${c}" ${c===cat?"selected":""} style="color:${CAT_COLORS[c]}">${c}</option>`).join("")}
+      </select>`;
+    list.appendChild(card);
+  });
+}
+
+function pad(n) { return String(n).padStart(2,"0"); }
+function toICSDate(d, t) {
+  const [y,m,dd] = d.split("-");
+  if (!t) return `${y}${pad(m)}${pad(dd)}`;
+  const [h,min] = t.split(":");
+  return `${y}${pad(m)}${pad(dd)}T${pad(h)}${pad(min)}00`;
+}
+
+function download() {
+  const lines = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//EmailToICS//EN","CALSCALE:GREGORIAN"];
+  extractedEvents.forEach((ev, i) => {
+    const allDay = !ev.startTime;
+    const dtS = toICSDate(ev.date, ev.startTime);
+    const dtE = ev.endTime ? toICSDate(ev.date, ev.endTime) : dtS;
+    const cat = categoryOverrides[i] !== undefined ? categoryOverrides[i] : (ev.category || "");
+    lines.push("BEGIN:VEVENT");
+    lines.push(`UID:ev-${i}-${Date.now()}@emailtoics`);
+    lines.push(`SUMMARY:${ev.title}`);
+    if (allDay) { lines.push(`DTSTART;VALUE=DATE:${dtS}`); lines.push(`DTEND;VALUE=DATE:${dtE}`); }
+    else { lines.push(`DTSTART:${dtS}`); lines.push(`DTEND:${dtE}`); }
+    if (ev.location) lines.push(`LOCATION:${ev.location}`);
+    if (ev.description) lines.push(`DESCRIPTION:${ev.description.replace(/\n/g,"\\n")}`);
+    if (cat) lines.push(`CATEGORIES:${cat}`);
+    lines.push("END:VEVENT");
+  });
+  lines.push("END:VCALENDAR");
+  const blob = new Blob([lines.join("\r\n")], { type:"text/calendar" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href=url; a.download="events.ics"; a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
